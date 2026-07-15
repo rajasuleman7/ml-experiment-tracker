@@ -1,0 +1,20 @@
+# MLflow artifacts
+mlruns/
+mlartifacts/
+*.db
+
+# Models
+models/*.pkl
+models/*.joblib
+models/experiment_summary.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
